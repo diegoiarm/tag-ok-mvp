@@ -19,6 +19,8 @@ public class PorticoResponse
     private double latitud;
     private double longitud;
 
+    private String autopista;
+
     private List<ReglaTarifariaResponse> reglas;
     private CalendarioTarifarioResponse calendario;
 }
