@@ -11,7 +11,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class PorticoResponse 
+public class PorticoResponse implements TollResponse
 {
     private Long id;
     private String codigo;
